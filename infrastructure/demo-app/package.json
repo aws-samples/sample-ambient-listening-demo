@@ -12,7 +12,7 @@
     "test": "jest"
   },
   "dependencies": {
-    "aws-cdk-lib": "2.262.1",
+    "aws-cdk-lib": "2.279.0",
     "constructs": "10.6.0",
     "cdk-nag": "2.38.2",
     "source-map-support": "0.5.21"
